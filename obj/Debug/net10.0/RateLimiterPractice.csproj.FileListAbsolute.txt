@@ -1,0 +1,14 @@
+/Users/johnmichael/Projects/RateLimiterPractice/bin/Debug/net10.0/RateLimiterPractice
+/Users/johnmichael/Projects/RateLimiterPractice/bin/Debug/net10.0/RateLimiterPractice.deps.json
+/Users/johnmichael/Projects/RateLimiterPractice/bin/Debug/net10.0/RateLimiterPractice.runtimeconfig.json
+/Users/johnmichael/Projects/RateLimiterPractice/bin/Debug/net10.0/RateLimiterPractice.dll
+/Users/johnmichael/Projects/RateLimiterPractice/bin/Debug/net10.0/RateLimiterPractice.pdb
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/RateLimiterPractice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/RateLimiterPractice.AssemblyInfoInputs.cache
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/RateLimiterPractice.AssemblyInfo.cs
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/RateLimiterPractice.csproj.CoreCompileInputs.cache
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/RateLimiterPractice.dll
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/refint/RateLimiterPractice.dll
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/RateLimiterPractice.pdb
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/RateLimiterPractice.genruntimeconfig.cache
+/Users/johnmichael/Projects/RateLimiterPractice/obj/Debug/net10.0/ref/RateLimiterPractice.dll

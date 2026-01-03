@@ -1,0 +1,7 @@
+﻿services:
+  ratelimiterpractice:
+    image: ratelimiterpractice
+    build:
+      context: .
+      dockerfile: Dockerfile
+
